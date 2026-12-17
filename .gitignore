@@ -7,3 +7,6 @@ dist
 
 # Personal documents (CVs with phone numbers): never publish
 public/documents/
+
+# Full-size originals; the site uses the lighter .mp4 versions
+media-originals/

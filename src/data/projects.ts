@@ -56,7 +56,7 @@ export const projects: Project[] = [
         summary: 'End‑to‑end platform for management and control of AI models; front‑end and back‑end contributions for a robust user experience and efficient AI operations.',
         tags: ['AI', 'Full Stack'],
         status: 'current',
-        image: 'images/ai4all.gif',
+        image: 'images/ai4all.mp4',
         //gallery: ['images/placeholder-3.svg'],
         //details: 'Extended info for the project. Replace with your own copy.'
     },
@@ -69,7 +69,7 @@ export const projects: Project[] = [
         summary: 'Tower defense with deck‑building mechanics for PC. Uses a card deck to deploy traps and real‑time strategies against waves of enemies; co‑developed with Barely Alive Studio.',
         tags: ['Game', 'Unity', '2D'],
         status: 'current',
-        image: 'images/party_demon.gif',
+        image: 'images/party_demon.mp4',
         links: [
             { title: "Party Demon", label: 'Steam', url: 'https://store.steampowered.com/app/1659530/Party_Demon/' },
         ],
@@ -83,7 +83,7 @@ export const projects: Project[] = [
         summary: 'Internal platform for managing users, devices, games, and QA tools; creating reward codes; saving/restoring game variable state; and optimizing QA workflows with automations.',
         tags: ['Unity', 'Web App', 'UI/UX'],
         status: 'shipped',
-        image: 'images/hyperbeard.gif',
+        image: 'images/hyperbeard.mp4',
         links: [
             { title: "HyperCheats", label: 'Video', url: 'https://www.youtube.com/watch?v=jg1zoCG5wBg' },
         ],
@@ -98,7 +98,7 @@ export const projects: Project[] = [
     summary: 'Real‑time architectural visualization web app; explore, customize and tour future homes in‑browser. Easily adaptable to new models, materials and furniture.',
     tags: ['Web App', '3D', 'Unreal Engine'],
     status: 'shipped',
-    image: 'images/kambio.gif',
+    image: 'images/kambio.mp4',
     links: [
         { title: "ArchVis Configurator", label: 'Video', url: 'https://www.youtube.com/watch?v=T402YGcUt_Y' },
     ],
@@ -112,7 +112,7 @@ export const projects: Project[] = [
     summary: 'Mobile training app for amateur footballers; ML posture detection via phone camera, performance comparison to pros, leaderboard, and metrics like vertical jump and reaction time.',
     tags: ['Mobile', 'ML', 'Computer Vision'],
     status: 'shipped',
-      image: 'images/marakana.gif',
+      image: 'images/marakana.mp4',
       links: [
           { title: "Combine", label: 'Video', url: 'https://www.youtube.com/watch?v=o_8BXjnw_ow' },
       ],  
@@ -127,7 +127,7 @@ export const projects: Project[] = [
     summary: '5-meter-diameter interactive touchscreen table for the Mexican delegation at Hannover Messe; custom hardware, computer vision, and a Unity app.',
     tags: ['Unity', 'Hardware', 'Computer Vision'],
     status: 'shipped',
-      image: 'images/catalyst.gif',
+      image: 'images/catalyst.mp4',
     //gallery: ['images/placeholder-1.svg','images/placeholder-2.svg'],
     //details: 'Extended info about HyperCheats: architecture, stack, and outcomes. Replace this with your own copy.'
     },
