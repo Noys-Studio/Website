@@ -1,0 +1,9 @@
+.vs
+node_modules
+
+# Built by npm run build
+dist
+*.tsbuildinfo
+
+# Personal documents (CVs with phone numbers): never publish
+public/documents/
